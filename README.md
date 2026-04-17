@@ -23,20 +23,14 @@
 
 <br />
 
-<a href="https://pointerpointer.com/"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/us.svg" title="EN" width="10" /></a> I am an IT enthusiast, with a postgraduate degree in Artificial Intelligence and Machine Learning, and focused on **Software Development**. My goal is to learn, grow, and share knowledge in these fields to contribute to innovative and impactful projects. I am passionate about exploring the world of technology and inspiring others to join this exciting journey.
+<a href="https://pointerpointer.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/us.svg" title="EN" width="10" /></a> I am an IT enthusiast, with a postgraduate degree in Artificial Intelligence and Machine Learning, and focused on **Software Development**. My goal is to learn, grow, and share knowledge in these fields to contribute to innovative and impactful projects. I am passionate about exploring the world of technology and inspiring others to join this exciting journey.
 
-<a href="https://findtheinvisiblecow.com/"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/br.svg" title="PT-BR" width="10" /></a> Sou entusiasta de TI, pós-graduado em Inteligência Artificial e Aprendizado de Máquina, e focado em **Desenvolvimento de Software**. Busco aprender, crescer e compartilhar conhecimentos nesses campos para contribuir com projetos inovadores e impactantes. Minha paixão é explorar o mundo da tecnologia e inspirar outros a se envolverem nessa jornada emocionante.
+<a href="https://findtheinvisiblecow.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/br.svg" title="PT-BR" width="10" /></a> Sou entusiasta de TI, pós-graduado em Inteligência Artificial e Aprendizado de Máquina, e focado em **Desenvolvimento de Software**. Busco aprender, crescer e compartilhar conhecimentos nesses campos para contribuir com projetos inovadores e impactantes. Minha paixão é explorar o mundo da tecnologia e inspirar outros a se envolverem nessa jornada emocionante.
 
 <br />
 
 ## Toolbox
 
-<a href="https://github.com/search?l=C&q=user%3Aheltonricardo&type=Repositories">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C-fff?logo=c&logoColor=a8b9cc&style=flat-square" />
-        <img src="https://img.shields.io/badge/C-0d1117?logo=c&logoColor=a8b9cc&style=flat-square" title="C" height="30" />
-    </picture>
-</a>
 <a href="https://github.com/search?l=Python&q=user%3Aheltonricardo&type=Repositories">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-fff?logo=python&logoColor=ffdf5b&style=flat-square" />
@@ -79,22 +73,10 @@
         <img src="https://img.shields.io/badge/CSS-0d1117?logo=css&logoColor=663399&style=flat-square" title="CSS 3" height="30" />
     </picture>
 </a>
-<a href="https://github.com/search?l=JavaScript&q=user%3Aheltonricardo&type=Repositories">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-fff?logo=javascript&logoColor=f7df1e&style=flat-square" />
-        <img src="https://img.shields.io/badge/JavaScript-0d1117?logo=javascript&logoColor=f7df1e&style=flat-square" title="JavaScript" height="30" />
-    </picture>
-</a>
 <a href="https://github.com/search?l=TypeScript&q=user%3Aheltonricardo&type=Repositories">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/TypeScript-fff?logo=typescript&logoColor=3178c6&style=flat-square" />
         <img src="https://img.shields.io/badge/TypeScript-0d1117?logo=typescript&logoColor=3178c6&style=flat-square" title="TypeScript" height="30" />
-    </picture>
-</a>
-<a href="https://github.com/search?l=Svelte&q=user%3Aheltonricardo&type=Repositories">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Svelte-fff?logo=svelte&logoColor=ff3e00&style=flat-square" />
-        <img src="https://img.shields.io/badge/Svelte-0d1117?logo=svelte&logoColor=ff3e00&style=flat-square" title="Svelte" height="30" />
     </picture>
 </a>
 <a href="https://github.com/search?q=user%3Aheltonricardo+react&type=Repositories">
@@ -109,28 +91,34 @@
         <img src="https://img.shields.io/badge/Next-0d1117?logo=next.js&logoColor=white&style=flat-square" title="Next.js" height="30" />
     </picture>
 </a>
-<a href="https://remix.run/">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Remix-fff?logo=remix&logoColor=222&style=flat-square" />
-        <img src="https://img.shields.io/badge/Remix-0d1117?logo=remix&logoColor=white&style=flat-square" title="Remix" height="30" />
-    </picture>
-</a>
-<a href="https://www.docker.com/">
+<a href="https://www.docker.com">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-fff?logo=docker&logoColor=2496ed&style=flat-square" />
         <img src="https://img.shields.io/badge/Docker-0d1117?logo=docker&logoColor=2496ed&style=flat-square" title="Docker" height="30" />
-    </picture>
-</a>
-<a href="https://www.jenkins.io">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Jenkins-fff?logo=jenkins&logoColor=d24939&style=flat-square" />
-        <img src="https://img.shields.io/badge/Jenkins-0d1117?logo=jenkins&logoColor=d24939&style=flat-square" title="Jenkins" height="30" />
     </picture>
 </a>
 <a href="https://kubernetes.io">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Kubernetes-fff?logo=kubernetes&logoColor=326ce5&style=flat-square" />
         <img src="https://img.shields.io/badge/Kubernetes-0d1117?logo=kubernetes&logoColor=326ce5&style=flat-square" title="Kubernetes" height="30" />
+    </picture>
+</a>
+<a href="https://argo-cd.readthedocs.io">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Argo_CD-fff?logo=argo&logoColor=ef7b4d&style=flat-square" />
+        <img src="https://img.shields.io/badge/Argo_CD-0d1117?logo=argo&logoColor=ef7b4d&style=flat-square" title="Argo" height="30" />
+    </picture>
+</a>
+<a href="https://www.rancher.com">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Rancher-fff?logo=rancher&logoColor=0075a8&style=flat-square" />
+        <img src="https://img.shields.io/badge/Rancher-0d1117?logo=rancher&logoColor=0075a8&style=flat-square" title="Rancher" height="30" />
+    </picture>
+</a>
+<a href="https://www.jenkins.io">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Jenkins-fff?logo=jenkins&logoColor=d24939&style=flat-square" />
+        <img src="https://img.shields.io/badge/Jenkins-0d1117?logo=jenkins&logoColor=d24939&style=flat-square" title="Jenkins" height="30" />
     </picture>
 </a>
 

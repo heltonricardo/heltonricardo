@@ -2,21 +2,21 @@
 
 <div style="display:inline-block">
     <a href="https://t.me/heltonricardo">
-        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/telegram.svg" title="Telegram: heltonricardo" height="33" width="33" />
+        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/telegram.svg" title="Telegram: heltonricardo" />
     </a>
     <a href="mailto:helton.contato@proton.me">
-        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/email.svg" title="E-mail: helton.contato@proton.me" height="33" width="33" />
+        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/email.svg" title="E-mail: helton.contato@proton.me" />
     </a>
     <a href="https://linkedin.com/in/heltonricardo">
-        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/linkedin.svg" title="LinkedIn: heltonricardo" height="33" width="33" />
+        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/linkedin.svg" title="LinkedIn: heltonricardo" />
     </a>
     <a href="https://helton.vercel.app">
-        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/site.svg" title="Site: helton.vercel.app" height="33" width="33" />
+        <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/site.svg" title="Site: helton.vercel.app" />
     </a>
     <a href="https://medium.com/@heltonricardo">
         <picture>
             <source media="(prefers-color-scheme: light)" srcset="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/medium_for_light.svg" />
-            <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/medium_for_dark.svg" title="Medium: @heltonricardo" height="33" width="33" />
+            <img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/medium_for_dark.svg" title="Medium: @heltonricardo" />
         </picture>
     </a>
 </div>

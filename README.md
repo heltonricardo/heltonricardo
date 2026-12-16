@@ -23,20 +23,14 @@
 
 <br />
 
-<a href="https://pointerpointer.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/us.svg" title="EN" width="10" /></a> I am an IT enthusiast, with a postgraduate degree in Artificial Intelligence and Machine Learning, and focused on **Software Development**. My goal is to learn, grow, and share knowledge in these fields to contribute to innovative and impactful projects. I am passionate about exploring the world of technology and inspiring others to join this exciting journey.
+<a href="https://pointerpointer.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/us.svg" title="EN" width="10" /></a> Application Developer at IBM, in software since 2020. I build back-end and cloud applications. AWS certified, with a postgraduate degree in AI and Machine Learning. Former programming marathon competitor, and I teach programming in my spare time.
 
-<a href="https://findtheinvisiblecow.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/br.svg" title="PT-BR" width="10" /></a> Sou entusiasta de TI, pós-graduado em Inteligência Artificial e Aprendizado de Máquina, e focado em **Desenvolvimento de Software**. Busco aprender, crescer e compartilhar conhecimentos nesses campos para contribuir com projetos inovadores e impactantes. Minha paixão é explorar o mundo da tecnologia e inspirar outros a se envolverem nessa jornada emocionante.
+<a href="https://findtheinvisiblecow.com"><img src="https://tvfc7fapipteqgrn.public.blob.vercel-storage.com/br.svg" title="PT-BR" width="10" /></a> Desenvolvedor de aplicações na IBM, na área de software desde 2020. Construo aplicações back-end e em nuvem. Certificado AWS e pós-graduado em IA e Aprendizado de Máquina. Ex-competidor de maratonas de programação e professor de programação nas horas vagas.
 
 <br />
 
 ## Toolbox
 
-<a href="https://github.com/search?l=Python&q=user%3Aheltonricardo&type=Repositories">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-fff?logo=python&logoColor=ffdf5b&style=flat-square" />
-        <img src="https://img.shields.io/badge/Python-0d1117?logo=python&logoColor=ffdf5b&style=flat-square" title="Python" height="30" />
-    </picture>
-</a>
 <a href="https://github.com/search?l=java&q=user%3Aheltonricardo&type=Repositories">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Java-fff?logo=openjdk&logoColor=ca3132&style=flat-square" />
@@ -46,37 +40,38 @@
 <a href="https://quarkus.io/">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Quarkus-fff?logo=quarkus&logoColor=4695eb&style=flat-square" />
-        <img src="https://img.shields.io/badge/Quarkus-0d1117?logo=quarkus&logoColor=4695eb&style=flat-square" title="Quarkus" height="30"/>
+        <img src="https://img.shields.io/badge/Quarkus-0d1117?logo=quarkus&logoColor=4695eb&style=flat-square" title="Quarkus" height="30" />
     </picture>
+</a>
 <a href="https://spring.io/">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Spring-fff?logo=spring&logoColor=6db33f&style=flat-square" />
         <img src="https://img.shields.io/badge/Spring-0d1117?logo=spring&logoColor=6db33f&style=flat-square" title="Spring" height="30" />
     </picture>
 </a>
-</a>
-<a href="https://www.postgresql.org">
+<a href="https://github.com/search?l=Python&q=user%3Aheltonricardo&type=Repositories">
     <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-fff?logo=postgresql&logoColor=4169e1&style=flat-square" />
-        <img src="https://img.shields.io/badge/PostgreSQL-0d1117?logo=postgresql&logoColor=4169e1&style=flat-square" title="PostgreSQL" height="30" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-fff?logo=python&logoColor=ffdf5b&style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-0d1117?logo=python&logoColor=ffdf5b&style=flat-square" title="Python" height="30" />
     </picture>
 </a>
-<a href="https://github.com/search?l=HTML&q=user%3Aheltonricardo&type=Repositories">
+<a href="https://fastapi.tiangolo.com">
     <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HTML-fff?logo=html5&logoColor=e34f26&style=flat-square" />
-        <img src="https://img.shields.io/badge/HTML-0d1117?logo=html5&logoColor=e34f26&style=flat-square" title="HTML 5" height="30" />
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/FastAPI-fff?logo=fastapi&logoColor=009688&style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-0d1117?logo=fastapi&logoColor=009688&style=flat-square" title="FastAPI" height="30" />
     </picture>
 </a>
-<a href="https://github.com/search?l=CSS&q=user%3Aheltonricardo&type=Repositories">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS-fff?logo=css&logoColor=663399&style=flat-square" />
-        <img src="https://img.shields.io/badge/CSS-0d1117?logo=css&logoColor=663399&style=flat-square" title="CSS 3" height="30" />
-    </picture>
-</a>
+<br />
 <a href="https://github.com/search?l=TypeScript&q=user%3Aheltonricardo&type=Repositories">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/TypeScript-fff?logo=typescript&logoColor=3178c6&style=flat-square" />
         <img src="https://img.shields.io/badge/TypeScript-0d1117?logo=typescript&logoColor=3178c6&style=flat-square" title="TypeScript" height="30" />
+    </picture>
+</a>
+<a href="https://github.com/search?l=JavaScript&q=user%3Aheltonricardo&type=Repositories">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/JavaScript-fff?logo=javascript&logoColor=f7df1e&style=flat-square" />
+        <img src="https://img.shields.io/badge/JavaScript-0d1117?logo=javascript&logoColor=f7df1e&style=flat-square" title="JavaScript" height="30" />
     </picture>
 </a>
 <a href="https://github.com/search?q=user%3Aheltonricardo+react&type=Repositories">
@@ -91,6 +86,31 @@
         <img src="https://img.shields.io/badge/Next-0d1117?logo=next.js&logoColor=white&style=flat-square" title="Next.js" height="30" />
     </picture>
 </a>
+<a href="https://github.com/search?l=HTML&q=user%3Aheltonricardo&type=Repositories">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/HTML-fff?logo=html5&logoColor=e34f26&style=flat-square" />
+        <img src="https://img.shields.io/badge/HTML-0d1117?logo=html5&logoColor=e34f26&style=flat-square" title="HTML 5" height="30" />
+    </picture>
+</a>
+<a href="https://github.com/search?l=CSS&q=user%3Aheltonricardo&type=Repositories">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/CSS-fff?logo=css&logoColor=663399&style=flat-square" />
+        <img src="https://img.shields.io/badge/CSS-0d1117?logo=css&logoColor=663399&style=flat-square" title="CSS 3" height="30" />
+    </picture>
+</a>
+<br />
+<a href="https://www.postgresql.org">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/PostgreSQL-fff?logo=postgresql&logoColor=4169e1&style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0d1117?logo=postgresql&logoColor=4169e1&style=flat-square" title="PostgreSQL" height="30" />
+    </picture>
+</a>
+<a href="https://aws.amazon.com">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/AWS-fff?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48cGF0aCBmaWxsPSIjZmY5OTAwIiBkPSJNMTgwLjQgMjAzYy0uNyAyMi42IDEwLjYgMzIuNyAxMC45IDM5LS4xIDEuMy0uNiAyLjUtMS4zIDMuNnMtMS43IDItMi44IDIuNmwtMTIuOCA5Yy0xLjcgMS4yLTMuNiAxLjgtNS42IDEuOS0uNCAwLTguMiAxLjgtMjAuNS0yNS42LTcuNSA5LjQtMTcgMTYuOS0yNy45IDIycy0yMi43IDcuNy0zNC43IDcuNWMtMTYuMyAuOS02MC40LTkuMi01OC4xLTU2LjItMS42LTM4LjMgMzQuMS02Mi4xIDcwLjktNjAgNy4xIDAgMjEuNiAuNCA0NyA2LjNsMC0xNS42YzIuNy0yNi41LTE0LjctNDctNDQuOC00My45LTIuNCAwLTE5LjQtLjUtNDUuOCAxMC4xLTcuNCAzLjQtOC4zIDIuOC0xMC44IDIuOC03LjQgMC00LjQtMjEuNS0yLjktMjQuMiA1LjItNi40IDM1LjktMTguNCA2NS45LTE4LjIgMjAuMS0xLjggNDAuMSA0LjQgNTUuNyAxNy4zIDYuMyA3LjEgMTEuMiAxNS40IDE0LjIgMjQuNHM0LjIgMTguNSAzLjUgMjhsMCA2OS4zek05NCAyMzUuNGMzMi40LS41IDQ2LjItMjAgNDkuMy0zMC41IDIuNS0xMC4xIDIuMS0xNi40IDIuMS0yNy40LTkuNy0yLjMtMjMuNi00LjktMzkuNi00LjktMTUuMi0xLjEtNDIuOCA1LjYtNDEuNyAzMi4zLTEuMiAxNi44IDExLjEgMzEuNCAzMCAzMC41em0xNzAuOSAyMy4xYy03LjkgLjctMTEuNS00LjktMTIuNy0xMC40TDIwMi40IDgzLjRjLTEtMi44LTEuNi01LjYtMS45LTguNi0uMi0xLjIgLjEtMi40IC44LTMuNHMxLjgtMS42IDMtMS44Yy4yIDAtMi4xIDAgMjIuMiAwIDguOC0uOSAxMS42IDYgMTIuNiAxMC40TDI3NC45IDIyMC44IDMwOC4xIDgwYy41LTMuMiAyLjktMTEuMSAxMi44LTEwLjJsMTcuMiAwYzIuMi0uMiAxMS4xLS41IDEyLjcgMTAuNEwzODQuMSAyMjIuNyA0MjEgODAuMWMuNS0yLjIgMi43LTExLjQgMTIuNy0xMC40bDE5LjcgMGMuOS0uMSA2LjItLjggNS4zIDguNi0uNCAxLjggMy40LTEwLjctNTIuOCAxNjkuOS0xLjEgNS41LTQuOCAxMS4xLTEyLjcgMTAuNGwtMTguNyAwYy0xMC45IDEuMi0xMi41LTkuNy0xMi43LTEwLjdsLTMzLjItMTM3LjEtMzIuOCAxMzdjLS4yIDEuMS0xLjcgMTEuOS0xMi43IDEwLjdsLTE4LjMgMCAwIDB6bTI3My41IDUuNmMtNS45IDAtMzMuOS0uMy01Ny40LTEyLjMtMi4zLTEtNC4zLTIuNi01LjctNC44cy0yLjEtNC42LTIuMS03LjFsMC0xMC43YzAtOC41IDYuMi02LjkgOC44LTUuOSAxMCA0LjEgMTYuNSA3LjEgMjguOCA5LjYgMzYuNyA3LjUgNTIuOC0yLjMgNTYuNy00LjUgMTMuMi03LjggMTQuMi0yNS43IDUuMy0zNC45LTEwLjUtOC44LTE1LjUtOS4xLTUzLjEtMjEtNC42LTEuMy00My43LTEzLjYtNDMuOC01Mi40LS42LTI4LjIgMjUtNTYuMiA2OS41LTU2IDEyLjcgMCA0Ni40IDQuMSA1NS42IDE1LjYgMS40IDIuMSAyIDQuNiAxLjkgN2wwIDEwLjFjMCA0LjQtMS42IDYuNy00LjkgNi43LTcuNy0uOS0yMS40LTExLjItNDkuMi0xMC44LTYuOS0uNC0zOS45IC45LTM4LjQgMjUtLjQgMTkgMjYuNiAyNi4xIDI5LjcgMjYuOSAzNi41IDExIDQ4LjYgMTIuOCA2My4xIDI5LjYgMTcuMSAyMi4yIDcuOSA0OC4zIDQuMyA1NS40LTE5LjEgMzcuNS02OC40IDM0LjQtNjkuMyAzNC40em00MC4yIDEwNC45Yy03MCA1MS43LTE3MS43IDc5LjItMjU4LjUgNzkuMi0xMTcuMSAuOC0yMzAuMy00Mi4zLTMxNy4zLTEyMC43LTYuNS01LjktLjgtMTQgNy4yLTkuNSA5Ni41IDU1LjIgMjA1LjcgODQuMiAzMTYuOSA4NC4xIDgzLS40IDE2NS4xLTE3LjMgMjQxLjYtNDkuNSAxMS44LTUgMjEuOCA3LjggMTAuMSAxNi40em0yOS4yLTMzLjNjLTktMTEuNS01OS4zLTUuNC04MS44LTIuNy02LjggLjgtNy45LTUuMS0xLjgtOS41IDQwLjEtMjguMiAxMDUuOS0yMC4xIDExMy40LTEwLjYgNy41IDkuNS0yLjEgNzUuNC0zOS42IDEwNi45LTUuOCA0LjktMTEuMyAyLjMtOC43LTQuMSA4LjQtMjEuMyAyNy40LTY4LjUgMTguNC04MHoiLz48L3N2Zz4=&style=flat-square" />
+        <img src="https://img.shields.io/badge/AWS-0d1117?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48cGF0aCBmaWxsPSIjZmY5OTAwIiBkPSJNMTgwLjQgMjAzYy0uNyAyMi42IDEwLjYgMzIuNyAxMC45IDM5LS4xIDEuMy0uNiAyLjUtMS4zIDMuNnMtMS43IDItMi44IDIuNmwtMTIuOCA5Yy0xLjcgMS4yLTMuNiAxLjgtNS42IDEuOS0uNCAwLTguMiAxLjgtMjAuNS0yNS42LTcuNSA5LjQtMTcgMTYuOS0yNy45IDIycy0yMi43IDcuNy0zNC43IDcuNWMtMTYuMyAuOS02MC40LTkuMi01OC4xLTU2LjItMS42LTM4LjMgMzQuMS02Mi4xIDcwLjktNjAgNy4xIDAgMjEuNiAuNCA0NyA2LjNsMC0xNS42YzIuNy0yNi41LTE0LjctNDctNDQuOC00My45LTIuNCAwLTE5LjQtLjUtNDUuOCAxMC4xLTcuNCAzLjQtOC4zIDIuOC0xMC44IDIuOC03LjQgMC00LjQtMjEuNS0yLjktMjQuMiA1LjItNi40IDM1LjktMTguNCA2NS45LTE4LjIgMjAuMS0xLjggNDAuMSA0LjQgNTUuNyAxNy4zIDYuMyA3LjEgMTEuMiAxNS40IDE0LjIgMjQuNHM0LjIgMTguNSAzLjUgMjhsMCA2OS4zek05NCAyMzUuNGMzMi40LS41IDQ2LjItMjAgNDkuMy0zMC41IDIuNS0xMC4xIDIuMS0xNi40IDIuMS0yNy40LTkuNy0yLjMtMjMuNi00LjktMzkuNi00LjktMTUuMi0xLjEtNDIuOCA1LjYtNDEuNyAzMi4zLTEuMiAxNi44IDExLjEgMzEuNCAzMCAzMC41em0xNzAuOSAyMy4xYy03LjkgLjctMTEuNS00LjktMTIuNy0xMC40TDIwMi40IDgzLjRjLTEtMi44LTEuNi01LjYtMS45LTguNi0uMi0xLjIgLjEtMi40IC44LTMuNHMxLjgtMS42IDMtMS44Yy4yIDAtMi4xIDAgMjIuMiAwIDguOC0uOSAxMS42IDYgMTIuNiAxMC40TDI3NC45IDIyMC44IDMwOC4xIDgwYy41LTMuMiAyLjktMTEuMSAxMi44LTEwLjJsMTcuMiAwYzIuMi0uMiAxMS4xLS41IDEyLjcgMTAuNEwzODQuMSAyMjIuNyA0MjEgODAuMWMuNS0yLjIgMi43LTExLjQgMTIuNy0xMC40bDE5LjcgMGMuOS0uMSA2LjItLjggNS4zIDguNi0uNCAxLjggMy40LTEwLjctNTIuOCAxNjkuOS0xLjEgNS41LTQuOCAxMS4xLTEyLjcgMTAuNGwtMTguNyAwYy0xMC45IDEuMi0xMi41LTkuNy0xMi43LTEwLjdsLTMzLjItMTM3LjEtMzIuOCAxMzdjLS4yIDEuMS0xLjcgMTEuOS0xMi43IDEwLjdsLTE4LjMgMCAwIDB6bTI3My41IDUuNmMtNS45IDAtMzMuOS0uMy01Ny40LTEyLjMtMi4zLTEtNC4zLTIuNi01LjctNC44cy0yLjEtNC42LTIuMS03LjFsMC0xMC43YzAtOC41IDYuMi02LjkgOC44LTUuOSAxMCA0LjEgMTYuNSA3LjEgMjguOCA5LjYgMzYuNyA3LjUgNTIuOC0yLjMgNTYuNy00LjUgMTMuMi03LjggMTQuMi0yNS43IDUuMy0zNC45LTEwLjUtOC44LTE1LjUtOS4xLTUzLjEtMjEtNC42LTEuMy00My43LTEzLjYtNDMuOC01Mi40LS42LTI4LjIgMjUtNTYuMiA2OS41LTU2IDEyLjcgMCA0Ni40IDQuMSA1NS42IDE1LjYgMS40IDIuMSAyIDQuNiAxLjkgN2wwIDEwLjFjMCA0LjQtMS42IDYuNy00LjkgNi43LTcuNy0uOS0yMS40LTExLjItNDkuMi0xMC44LTYuOS0uNC0zOS45IC45LTM4LjQgMjUtLjQgMTkgMjYuNiAyNi4xIDI5LjcgMjYuOSAzNi41IDExIDQ4LjYgMTIuOCA2My4xIDI5LjYgMTcuMSAyMi4yIDcuOSA0OC4zIDQuMyA1NS40LTE5LjEgMzcuNS02OC40IDM0LjQtNjkuMyAzNC40em00MC4yIDEwNC45Yy03MCA1MS43LTE3MS43IDc5LjItMjU4LjUgNzkuMi0xMTcuMSAuOC0yMzAuMy00Mi4zLTMxNy4zLTEyMC43LTYuNS01LjktLjgtMTQgNy4yLTkuNSA5Ni41IDU1LjIgMjA1LjcgODQuMiAzMTYuOSA4NC4xIDgzLS40IDE2NS4xLTE3LjMgMjQxLjYtNDkuNSAxMS44LTUgMjEuOCA3LjggMTAuMSAxNi40em0yOS4yLTMzLjNjLTktMTEuNS01OS4zLTUuNC04MS44LTIuNy02LjggLjgtNy45LTUuMS0xLjgtOS41IDQwLjEtMjguMiAxMDUuOS0yMC4xIDExMy40LTEwLjYgNy41IDkuNS0yLjEgNzUuNC0zOS42IDEwNi45LTUuOCA0LjktMTEuMyAyLjMtOC43LTQuMSA4LjQtMjEuMyAyNy40LTY4LjUgMTguNC04MHoiLz48L3N2Zz4=&style=flat-square" title="AWS" height="30" />
+    </picture>
+</a>
 <a href="https://www.docker.com">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Docker-fff?logo=docker&logoColor=2496ed&style=flat-square" />
@@ -103,22 +123,29 @@
         <img src="https://img.shields.io/badge/Kubernetes-0d1117?logo=kubernetes&logoColor=326ce5&style=flat-square" title="Kubernetes" height="30" />
     </picture>
 </a>
-<a href="https://argo-cd.readthedocs.io">
-    <picture>
-        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Argo_CD-fff?logo=argo&logoColor=ef7b4d&style=flat-square" />
-        <img src="https://img.shields.io/badge/Argo_CD-0d1117?logo=argo&logoColor=ef7b4d&style=flat-square" title="Argo" height="30" />
-    </picture>
-</a>
 <a href="https://www.rancher.com">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Rancher-fff?logo=rancher&logoColor=0075a8&style=flat-square" />
         <img src="https://img.shields.io/badge/Rancher-0d1117?logo=rancher&logoColor=0075a8&style=flat-square" title="Rancher" height="30" />
     </picture>
 </a>
+<br />
+<a href="https://git-scm.com">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-fff?logo=git&logoColor=f05032&style=flat-square" />
+        <img src="https://img.shields.io/badge/Git-0d1117?logo=git&logoColor=f05032&style=flat-square" title="Git" height="30" />
+    </picture>
+</a>
 <a href="https://www.jenkins.io">
     <picture>
         <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Jenkins-fff?logo=jenkins&logoColor=d24939&style=flat-square" />
         <img src="https://img.shields.io/badge/Jenkins-0d1117?logo=jenkins&logoColor=d24939&style=flat-square" title="Jenkins" height="30" />
+    </picture>
+</a>
+<a href="https://argo-cd.readthedocs.io">
+    <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Argo_CD-fff?logo=argo&logoColor=ef7b4d&style=flat-square" />
+        <img src="https://img.shields.io/badge/Argo_CD-0d1117?logo=argo&logoColor=ef7b4d&style=flat-square" title="Argo" height="30" />
     </picture>
 </a>
 

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 41.999679 41.999999"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="linkedin.svg"
+   width="41.99968"
+   height="42"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.3853321"
+     inkscape:cx="16.978768"
+     inkscape:cy="66.866999"
+     inkscape:window-width="1920"
+     inkscape:window-height="1007"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="41.99968"
+       height="42"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <path
+     fill="#0076b2"
+     d="M 38.901345,1.5883633e-4 H 3.0983372 A 3.0673538,3.0673538 0 0 0 0,3.0296441 V 38.97724 a 3.0673538,3.0673538 0 0 0 3.0983372,3.0226 H 38.901345 a 3.074239,3.074239 0 0 0 3.098336,-3.032928 V 3.0193163 A 3.074239,3.074239 0 0 0 38.901345,1.5883633e-4 Z"
+     id="path1"
+     style="stroke-width:0.34426" />
+  <path
+     fill="#ffffff"
+     d="M 6.2173299,15.743154 H 12.451873 V 35.803165 H 6.2173299 Z M 9.3363228,5.7596233 A 3.6147267,3.6147267 0 1 1 5.721596,9.3709072 3.6147267,3.6147267 0 0 1 9.3363228,5.7596233 m 7.0263402,9.9835307 h 5.976348 v 2.754078 h 0.08262 c 0.833108,-1.57671 2.86424,-3.239484 5.897167,-3.239484 6.313723,-0.01377 7.484206,4.141444 7.484206,9.529108 v 11.016309 h -6.234543 v -9.759761 c 0,-2.323753 -0.04131,-5.315369 -3.239483,-5.315369 -3.198172,0 -3.742103,2.533751 -3.742103,5.163895 v 9.911235 H 16.36266 Z"
+     id="path2"
+     style="stroke-width:0.34426" />
+</svg>

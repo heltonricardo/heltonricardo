@@ -27,8 +27,6 @@
 
 <a href="https://findtheinvisiblecow.com"><img src="assets/br.svg" title="PT-BR" width="10" /></a> Desenvolvedor de aplicações na IBM, na área de software desde 2020. Construo aplicações back-end e em nuvem. Certificado AWS e pós-graduado em IA e Aprendizado de Máquina. Ex-competidor de maratonas de programação e professor de programação nas horas vagas.
 
-<br />
-
 ## Toolbox
 
 <a href="https://github.com/search?l=java&q=user%3Aheltonricardo&type=Repositories">

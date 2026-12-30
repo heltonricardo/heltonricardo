@@ -23,9 +23,9 @@
 
 <br />
 
-<a href="https://pointerpointer.com"><img src="assets/us.svg" title="EN" width="10" /></a> Application Developer at IBM, in software since 2020. I build back-end and cloud applications. AWS certified, with a postgraduate degree in AI and Machine Learning. Former programming marathon competitor, and I teach programming in my spare time.
+<a href="https://pointerpointer.com"><img src="assets/us.svg" title="EN" width="10" /></a> Application Developer at IBM, in software since 2020. I build back-end and cloud applications. Claude Certified Architect and AWS certified, with a postgraduate degree in AI and Machine Learning. Former programming marathon competitor, and I teach programming in my spare time.
 
-<a href="https://findtheinvisiblecow.com"><img src="assets/br.svg" title="PT-BR" width="10" /></a> Desenvolvedor de aplicações na IBM, na área de software desde 2020. Construo aplicações back-end e em nuvem. Certificado AWS e pós-graduado em IA e Aprendizado de Máquina. Ex-competidor de maratonas de programação e professor de programação nas horas vagas.
+<a href="https://findtheinvisiblecow.com"><img src="assets/br.svg" title="PT-BR" width="10" /></a> Desenvolvedor de aplicações na IBM, na área de software desde 2020. Construo aplicações back-end e em nuvem. Certificado Claude Certified Architect e AWS, pós-graduado em IA e Aprendizado de Máquina. Ex-competidor de maratonas de programação e professor de programação nas horas vagas.
 
 ## Toolbox
 
